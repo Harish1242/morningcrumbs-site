@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,39 +18,49 @@
   <meta name="twitter:title" content="Page not found | Morning Crumbs">
   <meta name="twitter:description" content="That Morning Crumbs page could not be found.">
   <meta name="twitter:image" content="https://morningcrumbs.co.uk/assets/img/og.jpg">
-  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  
+  <script defer src="https://os.saarholdings.co.uk/api/analytics/beacon.js" data-site="morningcrumbs.co.uk"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="index.html">
-        <img src="assets/brand/logo-header.webp" width="802" height="420" alt="Morning Crumbs, Buns and Coffee">
+      <a class="brand" href="/">
+        <img src="/assets/brand/logo-header.webp" width="720" height="387" alt="Morning Crumbs, Buns and Coffee">
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href="bringing.html">Bringing</a><a href="visit.html">Visit</a><a href="order.html">Order</a><a href="merch.html">Merch</a><a href="contact.html">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="/bringing.html">Menu</a>
+        <a href="/visit.html">Find us</a>
+        <a href="/order.html">Order</a>
+        <a class="btn btn-primary" href="/launch/">Get opening news</a>
       </nav>
     </div>
   </header>
+
   <main id="main">
     <section class="page-hero">
       <div class="wrap">
         <p class="kicker">Page not found</p>
         <h1>This page is still in the oven</h1>
         <p class="lede">Head back to the morning counter.</p>
-        <p class="actions"><a class="btn btn-primary" href="index.html">Back to home</a></p>
+        <p class="actions"><a class="btn btn-primary" href="/">Back to home</a></p>
       </div>
     </section>
-
   </main>
+
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <img src="assets/brand/logo-reversed.webp" width="640" height="640" alt="Morning Crumbs fox baker logo">
-        <p>SOFT BUNS. WARM SMILES</p>
-        <p class="small">GOOD MOOD STARTS WITH GOOD DOUGH</p>
+        <img src="/assets/brand/logo-reversed.webp" width="640" height="640" alt="Morning Crumbs fox baker logo">
+        <p>Soft buns. Warm smiles.</p>
+        <p class="small">Good mood starts with good dough.</p>
       </div>
       <div>
         <h2 class="small">Find us</h2>
@@ -60,22 +70,29 @@
           Heathhall<br>
           Dumfries DG1 1TZ
         </address>
+        <p><a data-phone href="tel:+447359574175">+44 7359 574175</a></p>
+        <p data-hours>Daily, 07:00 – 14:00</p>
         <p><a href="https://www.google.com/maps/search/?api=1&query=Former+Coral+unit+Edinburgh+Road+Heathhall+Dumfries+DG1+1TZ">Open map</a></p>
-        <p>Opening hours: coming soon</p>
       </div>
       <div>
         <h2 class="small">Stay in touch</h2>
-        <p><a href="mailto:operations@morningcrumbs.co.uk?subject=Morning%20Crumbs%20opening%20news">Get notified</a></p>
-        <p>Instagram coming soon</p>
-        <p class="small">Morning Crumbs is a brand of Saar Convenience Store Ltd, part of <a href="https://saarholdings.co.uk">SAAR Holdings</a>.</p>
+        <p><a href="/launch/">Get opening news</a></p>
+        <p class="small">Morning Crumbs is a brand of Saar Convenience Store Ltd, part of <a href="https://saarholdings.co.uk">SAAR Holdings</a>. Wrap Republic is at <a href="https://wraprepublic.co.uk">wraprepublic.co.uk</a>.</p>
         <nav class="footer-nav" aria-label="Footer">
-          <a href="vision.html">Our vision</a>
-          <a href="make.html">How we make it</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="llms.txt">llms.txt</a>
+          <a href="/bringing.html">Menu</a>
+          <a href="/visit.html">Find us</a>
+          <a href="/order.html">Order</a>
+          <a href="/privacy.html">Privacy</a>
         </nav>
       </div>
     </div>
   </footer>
+  <nav class="mobile-bar" aria-label="Quick links">
+    <a href="/bringing.html">Menu</a>
+    <a href="/visit.html">Find us</a>
+    <a href="/order.html">Order</a>
+  </nav>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/site.js"></script>
 </body>
 </html>
