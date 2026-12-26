@@ -1032,17 +1032,41 @@ h3 { font-size: 1.28rem; }
 }
 
 .launch-hero .brand-lockup {
-  width: min(168px, 52vw);
-  margin-bottom: 10px;
+  width: min(132px, 42vw);
+  margin-bottom: 6px;
 }
 
 .launch-layout {
   display: grid;
-  gap: 16px;
+  gap: 12px;
 }
 
 .launch-hero h1 {
-  font-size: clamp(1.9rem, 7vw, 3rem);
+  font-size: clamp(1.55rem, 6vw, 2.4rem);
+  margin: 4px 0 6px;
+}
+
+.launch-hours {
+  margin: 0;
+}
+
+.launch-optional {
+  border: 1px solid var(--rose);
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.launch-optional summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.launch-optional .field {
+  margin-top: 10px;
 }
 
 .launch-meta {
@@ -1071,7 +1095,16 @@ h3 { font-size: 1.28rem; }
 }
 
 .launch-page .signup-card {
-  margin-top: 8px;
+  margin-top: 0;
+}
+
+.launch-page .signup-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.35rem;
+}
+
+.launch-page .form-grid {
+  gap: 10px;
 }
 
 @media (min-width: 760px) {
@@ -1087,9 +1120,9 @@ h3 { font-size: 1.28rem; }
 }
 
 @media (max-width: 759px) {
-  .launch-hero { padding-top: 12px; }
-  .launch-hero h1 { font-size: 1.7rem; margin-bottom: 8px; }
-  .launch-page .signup-card { padding: 16px; }
+  .launch-hero { padding-top: 8px; }
+  .launch-hero h1 { font-size: 1.45rem; margin-bottom: 4px; }
+  .launch-page .signup-card { padding: 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -320,6 +320,8 @@
       if (Array.isArray(message)) message = message[0];
       if (message && typeof message === "object") message = message.message || "";
       showFieldError(input, String(message || "Please check this field."));
+      var details = input.closest("details");
+      if (details) details.open = true;
       if (!first) first = input;
     });
     return first;
@@ -353,6 +355,8 @@
       if (errors.length) {
         errors.forEach(function (pair) {
           showFieldError(pair[0], pair[1]);
+          var details = pair[0].closest("details");
+          if (details) details.open = true;
         });
         if (status) {
           status.hidden = false;
