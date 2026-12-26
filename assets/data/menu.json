@@ -1,0 +1,80 @@
+{
+  "currency": "GBP",
+  "priceNote": "Guide prices · final menu confirmed at launch",
+  "allergenNote": "Please speak to the team about allergens. The kitchen handles gluten, egg, milk, mustard, celery, sesame, soya and tree nuts.",
+  "categories": [
+    {
+      "id": "hot-drinks",
+      "name": "Hot Drinks",
+      "kicker": "Coffee and chai, brewed to order",
+      "items": [
+        { "name": "Masala Chai", "description": "Spiced tea with ginger, cardamom, cinnamon and whole milk.", "price": 2.50, "allergens": ["milk"] },
+        { "name": "Cutting Chai", "description": "Strong, sweet half-cup street-style chai.", "price": 1.50, "allergens": ["milk"] },
+        { "name": "Karak Chai", "description": "Extra-strong spiced tea with evaporated milk.", "price": 2.75, "allergens": ["milk"] },
+        { "name": "Americano", "description": "Rich espresso with hot water. Fairtrade beans.", "price": 2.00, "allergens": [] },
+        { "name": "Latte / Cappuccino", "description": "Espresso with steamed whole milk. Oat milk +20p.", "price": 2.75, "allergens": ["milk"] },
+        { "name": "Cardamom Latte", "description": "Espresso, steamed milk, cardamom syrup. Our signature drink.", "price": 3.25, "allergens": ["milk"] },
+        { "name": "Hot Chocolate", "description": "Rich Belgian-style hot chocolate with steamed milk.", "price": 2.75, "allergens": ["milk", "soya"] }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "kicker": "Served until 11am",
+      "items": [
+        { "name": "Sausage & Egg Muffin", "description": "Chicken sausage patty, free-range egg, cheddar in toasted muffin.", "price": 2.50, "allergens": ["gluten", "egg", "milk"] },
+        { "name": "Spiced Egg & Cheese Bake (V)", "description": "Masala-spiced scrambled egg and cheddar in golden pastry.", "price": 2.25, "allergens": ["gluten", "egg", "milk"], "veg": true },
+        { "name": "Beef Breakfast Roll", "description": "Beef rasher, fried egg, brown sauce in a soft white roll.", "price": 2.75, "allergens": ["gluten", "egg", "milk", "mustard", "celery"] },
+        { "name": "Paratha Breakfast Wrap", "description": "Masala egg, chicken sausage, chutney in a fresh paratha.", "price": 3.50, "allergens": ["gluten", "egg", "milk"] }
+      ]
+    },
+    {
+      "id": "savoury-bakes",
+      "name": "Savoury Bakes",
+      "kicker": "Baked for the counter",
+      "items": [
+        { "name": "Chicken Sausage Roll", "description": "Seasoned chicken in flaky puff pastry, baked fresh.", "price": 1.50, "allergens": ["gluten", "egg", "milk"] },
+        { "name": "Spicy Lamb Roll", "description": "Minced lamb, cumin, coriander, green chilli in puff pastry.", "price": 1.75, "allergens": ["gluten", "egg", "milk"] },
+        { "name": "Chicken Tikka Pasty", "description": "Marinated chicken tikka with peppers in shortcrust pastry.", "price": 2.50, "allergens": ["gluten", "egg", "milk", "mustard"] },
+        { "name": "Cheese & Onion Bake (V)", "description": "Mature cheddar and caramelised onion in golden puff pastry.", "price": 1.75, "allergens": ["gluten", "egg", "milk"], "veg": true },
+        { "name": "Keema & Pea Pie", "description": "Slow-cooked beef mince, peas, garam masala in shortcrust.", "price": 2.75, "allergens": ["gluten", "egg", "milk", "celery"] },
+        { "name": "Peri Peri Chicken Bake", "description": "Peri peri chicken in flaky pastry.", "price": 2.75, "allergens": ["gluten", "egg", "milk", "mustard"] },
+        { "name": "Veggie Samosa Bake (V)", "description": "Spiced potato, peas and onion in crispy puff pastry.", "price": 1.50, "allergens": ["gluten", "egg", "milk"], "veg": true }
+      ]
+    },
+    {
+      "id": "wraps",
+      "name": "Wraps",
+      "kicker": "Filled to order",
+      "items": [
+        { "name": "Chicken Tikka Paratha Wrap", "description": "Chicken tikka, mint chutney, cucumber, mozzarella in paratha.", "price": 3.95, "allergens": ["gluten", "milk", "sesame"] },
+        { "name": "Spicy Beef Wrap", "description": "Beef strips, jalapeños, cheddar, garlic mayo in flatbread.", "price": 4.25, "allergens": ["gluten", "milk", "egg", "mustard"] }
+      ]
+    },
+    {
+      "id": "sweet-treats",
+      "name": "Sweet Treats",
+      "kicker": "Biscuits, bakes and sweet pastry",
+      "items": [
+        { "name": "Cake Rusk (V)", "description": "Classic twice-baked sweet biscuit.", "price": 0.75, "allergens": ["gluten", "egg", "milk"], "veg": true },
+        { "name": "Jeera Biscuit (V)", "description": "Crisp cumin-flavoured savoury biscuit.", "price": 0.75, "allergens": ["gluten", "milk"], "veg": true },
+        { "name": "Chocolate Chip Cookie (V)", "description": "Soft-baked cookie with Belgian chocolate chips.", "price": 1.25, "allergens": ["gluten", "egg", "milk", "soya"], "veg": true },
+        { "name": "Cardamom Shortbread (V)", "description": "Buttery shortbread with cardamom and pistachio crumb.", "price": 1.25, "allergens": ["gluten", "milk", "tree-nuts"], "veg": true },
+        { "name": "Glazed Doughnut (V)", "description": "Classic sweet ring doughnut with vanilla glaze.", "price": 1.25, "allergens": ["gluten", "egg", "milk", "soya"], "veg": true },
+        { "name": "Gulab Jamun Danish (V)", "description": "Danish pastry filled with rose-scented gulab jamun cream.", "price": 2.25, "allergens": ["gluten", "egg", "milk"], "veg": true },
+        { "name": "Saffron & Pistachio Croissant (V)", "description": "Flaky croissant with saffron cream and crushed pistachios.", "price": 2.75, "allergens": ["gluten", "egg", "milk", "tree-nuts"], "veg": true }
+      ]
+    },
+    {
+      "id": "meal-deals",
+      "name": "Meal Deals",
+      "kicker": "Counter combinations",
+      "items": [
+        { "name": "Breakfast Deal (until 11am)", "description": "Any breakfast bake + cutting chai or Americano.", "priceLabel": "From £2.85", "allergens": [] },
+        { "name": "Lunch Deal", "description": "Any savoury bake or wrap + any hot drink + any biscuit.", "priceLabel": "From £4.50", "allergens": [] },
+        { "name": "Chai & Biscuit Combo", "description": "Masala chai + 2 biscuits of your choice.", "price": 3.00, "allergens": ["milk"] },
+        { "name": "Family Grab Bag", "description": "Any 4 savoury bakes + 4 hot drinks.", "price": 14.00, "allergens": [] }
+      ]
+    }
+  ]
+}
